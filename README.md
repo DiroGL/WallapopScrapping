@@ -1,4 +1,4 @@
-# 🏍️ Wallapop Scraper & Telegram Notifier
+# 🏍️ Wallapop Scraper con notificaciones en Telegram
 
 Este proyecto es una herramienta automatizada para monitorizar búsquedas en **Wallapop** (específicamente configurado para motos por defecto, pero adaptable) y recibir notificaciones instantáneas en **Telegram** con los nuevos anuncios.
 
@@ -94,6 +94,6 @@ python notifier_masivo.py
 - `utils.py`: Lógica compartida (procesamiento de datos, envío a Telegram, extracción de KM).
 - `wallapop_data.json`: Base de datos local (creada automáticamente).
 
-## ⚠️ Disclaimer
+## ⚠️ Advertencia de uso
 
 Este software es para fines educativos y de uso personal. El scraping automatizado puede ir en contra de los Términos de Servicio de Wallapop. Úsalo bajo tu propia responsabilidad y sé respetuoso con la frecuencia de las peticiones para no saturar sus servidores.
